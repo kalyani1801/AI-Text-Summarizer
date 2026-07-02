@@ -41,7 +41,7 @@ Text-Summarizer/
 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/kalyani1801/AI-Text-Summarizer.git
 ```
 
 2. Navigate to the project folder
